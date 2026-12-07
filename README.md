@@ -28,9 +28,10 @@ s.connect(('localhost',8000))
 while True: 
     msg=input("Client > ") 
     s.send(msg.encode()) 
-    print("Server > ",s.recv(1024).decode())****
+    print("Server > ",s.recv(1024).decode())
 ```
 ## OUPUT
+<img width="1222" height="743" alt="image" src="https://github.com/user-attachments/assets/120d700e-ae00-4898-8a8b-4a250fe43571" />
 
 ## RESULT
 Thus, the python program for creating Echo Client and Echo Server using TCP Sockets Links 
